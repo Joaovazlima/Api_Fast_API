@@ -1,0 +1,8 @@
+fastapi
+sqlalchemy
+passlib[bcrypt]
+python-jose[cryptofraphy]
+python-dotenv
+python-multipart
+uvicorn
+alembic

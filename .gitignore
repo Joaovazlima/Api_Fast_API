@@ -1,0 +1,15 @@
+.venv/
+env/
+venv/
+ENV/
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.sqlite3
+banco.db
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
